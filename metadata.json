@@ -1,0 +1,8 @@
+
+{
+  "name": "ChainDegree - Blockchain Academic Verification",
+  "description": "A decentralized platform for issuing and verifying academic credentials. Uses Gemini AI to audit transcripts and provide skill summaries for employers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
